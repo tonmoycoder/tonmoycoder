@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
 <title id="title">tonmoycoder — contribution city</title>
-<desc id="desc">tonmoycoder&#x27;s publicly visible GitHub calendar: 226 contributions across 35 active days, from 2025-12-14 to 2026-12-18. Each building is one day. Height is logarithmically scaled by contribution count; color follows the public calendar level. No activity is fabricated.</desc>
+<desc id="desc">tonmoycoder&#x27;s publicly visible GitHub calendar: 226 contributions across 35 active days, from 2025-12-14 to 2026-12-19. Each building is one day. Height is logarithmically scaled by contribution count; color follows the public calendar level. No activity is fabricated.</desc>
 <defs>
   <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0b1021"/><stop offset="1" stop-color="#101a2c"/></linearGradient>
   <radialGradient id="aura"><stop stop-color="#8b5cf6" stop-opacity=".12"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
@@ -11,7 +11,7 @@
 <ellipse cx="945" cy="285" rx="312" ry="186" fill="url(#aura)"/>
 <text x="48" y="36" fill="#a396ce" font-size="10" font-weight="600" letter-spacing="2.1">PUBLIC GITHUB CALENDAR / SELF-HOSTED</text>
 <text x="46" y="75" fill="#eef2ff" font-size="30" font-weight="650" letter-spacing="-.8">A city of small steps.</text>
-<text x="48" y="100" fill="#7f90b0" font-size="12">14 Dec 2025 — 18 Dec 2026</text>
+<text x="48" y="100" fill="#7f90b0" font-size="12">14 Dec 2025 — 19 Dec 2026</text>
 <text x="862" y="69" text-anchor="middle" fill="#dcd9f5" font-size="26" class="mono">226</text>
 <text x="862" y="91" text-anchor="middle" fill="#7686a4" font-size="9" letter-spacing="1.4">CONTRIBUTIONS</text>
 <text x="1008" y="69" text-anchor="middle" fill="#dcd9f5" font-size="26" class="mono">35</text>
@@ -57,6 +57,7 @@
 <g data-date="2026-11-03" data-count="15" data-level="4" data-height="62.41"><title>2026-11-03: 15 contributions</title><polygon points="1036.40,199.39 1046.40,205.39 1046.40,267.80 1036.40,261.80" fill="#2f595a"/><polygon points="1046.40,205.39 1062.40,200.39 1062.40,262.80 1046.40,267.80" fill="#4d9093"/><polygon points="1036.40,199.39 1052.40,194.39 1062.40,200.39 1046.40,205.39" fill="#7ce9ed" stroke="#7ce9ed" stroke-width=".45"/><path class="city-light" d="M1049.40 254.80l3-1 M1055.40 252.80l3-1 M1049.40 244.80l3-1 M1055.40 242.80l3-1 M1049.40 234.80l3-1 M1055.40 232.80l3-1 M1049.40 224.80l3-1 M1055.40 222.80l3-1 M1049.40 214.80l3-1 M1055.40 212.80l3-1" stroke="#e3ffff" stroke-width="1" opacity=".55" style="animation-delay:-3s"/></g>
 <g data-date="2026-11-26" data-count="0" data-level="0" data-height="0.00"><title>2026-11-26: 0 contributions</title><polygon points="1117.60,262.70 1133.60,257.70 1143.60,263.70 1127.60,268.70" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
 <g data-date="2026-10-19" data-count="0" data-level="0" data-height="0.00"><title>2026-10-19: 0 contributions</title><polygon points="985.60,263.20 1001.60,258.20 1011.60,264.20 995.60,269.20" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
+<g data-date="2026-12-19" data-count="0" data-level="0" data-height="0.00"><title>2026-12-19: 0 contributions</title><polygon points="1198.80,263.60 1214.80,258.60 1224.80,264.60 1208.80,269.60" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
 <g data-date="2026-11-11" data-count="1" data-level="1" data-height="20.10"><title>2026-11-11: 1 contributions</title><polygon points="1066.80,244.00 1076.80,250.00 1076.80,270.10 1066.80,264.10" fill="#12212a"/><polygon points="1076.80,250.00 1092.80,245.00 1092.80,265.10 1076.80,270.10" fill="#1e3644"/><polygon points="1066.80,244.00 1082.80,239.00 1092.80,245.00 1076.80,250.00" fill="#30576e" stroke="#30576e" stroke-width=".45"/><path class="city-light" d="M1079.80 257.10l3-1 M1085.80 255.10l3-1" stroke="#e3ffff" stroke-width="1" opacity=".55" style="animation-delay:-5s"/></g>
 <g data-date="2026-10-04" data-count="8" data-level="3" data-height="50.71"><title>2026-10-04: 8 contributions</title><polygon points="934.80,213.89 944.80,219.89 944.80,270.60 934.80,264.60" fill="#3b3158"/><polygon points="944.80,219.89 960.80,214.89 960.80,265.60 944.80,270.60" fill="#604f90"/><polygon points="934.80,213.89 950.80,208.89 960.80,214.89 944.80,219.89" fill="#9b80e8" stroke="#9b80e8" stroke-width=".45"/><path class="city-light" d="M947.80 257.60l3-1 M953.80 255.60l3-1 M947.80 247.60l3-1 M953.80 245.60l3-1 M947.80 237.60l3-1 M953.80 235.60l3-1 M947.80 227.60l3-1 M953.80 225.60l3-1" stroke="#e3ffff" stroke-width="1" opacity=".55" style="animation-delay:-3s"/></g>
 <g data-date="2026-12-04" data-count="0" data-level="0" data-height="0.00"><title>2026-12-04: 0 contributions</title><polygon points="1148.00,265.00 1164.00,260.00 1174.00,266.00 1158.00,271.00" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
