@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
 <title id="title">tonmoycoder — contribution city</title>
-<desc id="desc">tonmoycoder&#x27;s publicly visible GitHub calendar: 231 contributions across 38 active days, from 2025-12-28 to 2026-12-31. Each building is one day. Height is logarithmically scaled by contribution count; color follows the public calendar level. No activity is fabricated.</desc>
+<desc id="desc">tonmoycoder&#x27;s publicly visible GitHub calendar: 231 contributions across 38 active days, from 2025-12-28 to 2027-01-01. Each building is one day. Height is logarithmically scaled by contribution count; color follows the public calendar level. No activity is fabricated.</desc>
 <defs>
   <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0b1021"/><stop offset="1" stop-color="#101a2c"/></linearGradient>
   <radialGradient id="aura"><stop stop-color="#8b5cf6" stop-opacity=".12"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
@@ -11,7 +11,7 @@
 <ellipse cx="945" cy="285" rx="312" ry="186" fill="url(#aura)"/>
 <text x="48" y="36" fill="#a396ce" font-size="10" font-weight="600" letter-spacing="2.1">PUBLIC GITHUB CALENDAR / SELF-HOSTED</text>
 <text x="46" y="75" fill="#eef2ff" font-size="30" font-weight="650" letter-spacing="-.8">A city of small steps.</text>
-<text x="48" y="100" fill="#7f90b0" font-size="12">28 Dec 2025 — 31 Dec 2026</text>
+<text x="48" y="100" fill="#7f90b0" font-size="12">28 Dec 2025 — 01 Jan 2027</text>
 <text x="862" y="69" text-anchor="middle" fill="#dcd9f5" font-size="26" class="mono">231</text>
 <text x="862" y="91" text-anchor="middle" fill="#7686a4" font-size="9" letter-spacing="1.4">CONTRIBUTIONS</text>
 <text x="1008" y="69" text-anchor="middle" fill="#dcd9f5" font-size="26" class="mono">38</text>
@@ -47,6 +47,7 @@
 <g data-date="2026-11-16" data-count="0" data-level="0" data-height="0.00"><title>2026-11-16: 0 contributions</title><polygon points="1026.40,255.80 1042.40,250.80 1052.40,256.80 1036.40,261.80" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
 <g data-date="2026-12-09" data-count="2" data-level="1" data-height="28.35"><title>2026-12-09: 2 contributions</title><polygon points="1107.60,228.35 1117.60,234.35 1117.60,262.70 1107.60,256.70" fill="#12212a"/><polygon points="1117.60,234.35 1133.60,229.35 1133.60,257.70 1117.60,262.70" fill="#1e3644"/><polygon points="1107.60,228.35 1123.60,223.35 1133.60,229.35 1117.60,234.35" fill="#30576e" stroke="#30576e" stroke-width=".45"/><path class="city-light" d="M1120.60 249.70l3-1 M1126.60 247.70l3-1 M1120.60 239.70l3-1 M1126.60 237.70l3-1" stroke="#e3ffff" stroke-width="1" opacity=".55" style="animation-delay:-3s"/></g>
 <g data-date="2026-11-01" data-count="6" data-level="2" data-height="45.59"><title>2026-11-01: 6 contributions</title><polygon points="975.60,211.61 985.60,217.61 985.60,263.20 975.60,257.20" fill="#1d2a43"/><polygon points="985.60,217.61 1001.60,212.61 1001.60,258.20 985.60,263.20" fill="#2f446d"/><polygon points="975.60,211.61 991.60,206.61 1001.60,212.61 985.60,217.61" fill="#4c6eb0" stroke="#4c6eb0" stroke-width=".45"/><path class="city-light" d="M988.60 250.20l3-1 M994.60 248.20l3-1 M988.60 240.20l3-1 M994.60 238.20l3-1 M988.60 230.20l3-1 M994.60 228.20l3-1 M988.60 220.20l3-1 M994.60 218.20l3-1" stroke="#e3ffff" stroke-width="1" opacity=".55" style="animation-delay:-1s"/></g>
+<g data-date="2027-01-01" data-count="0" data-level="0" data-height="0.00"><title>2027-01-01: 0 contributions</title><polygon points="1188.80,257.60 1204.80,252.60 1214.80,258.60 1198.80,263.60" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
 <g data-date="2026-11-24" data-count="0" data-level="0" data-height="0.00"><title>2026-11-24: 0 contributions</title><polygon points="1056.80,258.10 1072.80,253.10 1082.80,259.10 1066.80,264.10" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
 <g data-date="2026-12-17" data-count="0" data-level="0" data-height="0.00"><title>2026-12-17: 0 contributions</title><polygon points="1138.00,259.00 1154.00,254.00 1164.00,260.00 1148.00,265.00" fill="#162039" stroke="#1d2a4b" stroke-width=".45"/></g>
 <g data-date="2026-11-09" data-count="2" data-level="1" data-height="28.35"><title>2026-11-09: 2 contributions</title><polygon points="1006.00,231.15 1016.00,237.15 1016.00,265.50 1006.00,259.50" fill="#12212a"/><polygon points="1016.00,237.15 1032.00,232.15 1032.00,260.50 1016.00,265.50" fill="#1e3644"/><polygon points="1006.00,231.15 1022.00,226.15 1032.00,232.15 1016.00,237.15" fill="#30576e" stroke="#30576e" stroke-width=".45"/><path class="city-light" d="M1019.00 252.50l3-1 M1025.00 250.50l3-1 M1019.00 242.50l3-1 M1025.00 240.50l3-1" stroke="#e3ffff" stroke-width="1" opacity=".55" style="animation-delay:-3s"/></g>
@@ -402,6 +403,7 @@
 <text x="946.60" y="340.70" fill="#677a9d" font-size="10">Oct</text>
 <text x="1048.60" y="322.20" fill="#677a9d" font-size="10">Nov</text>
 <text x="1130.20" y="307.40" fill="#677a9d" font-size="10">Dec</text>
+<text x="1211.80" y="292.60" fill="#677a9d" font-size="10">Jan</text>
 <path d="M48 510h1184" stroke="#29334c" stroke-opacity=".65"/>
 <text x="48" y="538" fill="#8092b1" font-size="10.5">One building = one day. Height is log-scaled activity, not code quality.</text>
 <text x="966" y="538" fill="#7183a2" font-size="10">LESS</text>
